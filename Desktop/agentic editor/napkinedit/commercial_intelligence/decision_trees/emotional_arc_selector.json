@@ -1,0 +1,12 @@
+{
+  "description": "Maps desired viewer feeling to emotional arc + pacing match",
+  "rules": [
+    { "feeling": "inspired", "emotional_arc": "inspiration_crescendo", "pacing_match": "slow_build_crescendo" },
+    { "feeling": "surprised", "emotional_arc": "surprise_reframe", "pacing_match": "flat_to_explosion" },
+    { "feeling": "warm", "emotional_arc": "nostalgia_warmth", "pacing_match": "breathing_rhythm" },
+    { "feeling": "amused_then_moved", "emotional_arc": "humor_to_heart", "pacing_match": "wave" },
+    { "feeling": "activated", "emotional_arc": "defiance", "pacing_match": "staccato_burst" },
+    { "feeling": "thoughtful", "emotional_arc": "bittersweet", "pacing_match": "long_take_punctuated" },
+    { "feeling": "energetic", "emotional_arc": "sustained_awe", "pacing_match": "staccato_burst" }
+  ]
+}

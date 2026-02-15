@@ -1,0 +1,11 @@
+{
+  "description": "Maps primary goal to recommended pacing curves",
+  "rules": [
+    { "goal": "grab_attention", "platforms": ["tiktok", "instagram_reels", "youtube_shorts"], "recommend": ["front_loaded", "staccato_burst"] },
+    { "goal": "tell_emotional_story", "platforms": ["youtube", "broadcast_tv", "cinema"], "recommend": ["slow_build_crescendo", "breathing_rhythm"] },
+    { "goal": "create_surprise", "platforms": ["*"], "recommend": ["flat_to_explosion", "slow_build_crescendo"] },
+    { "goal": "sustain_energy", "platforms": ["*"], "recommend": ["staccato_burst", "wave"] },
+    { "goal": "build_trust", "platforms": ["*"], "recommend": ["breathing_rhythm", "steady_rhythm"] },
+    { "goal": "luxury_prestige", "platforms": ["cinema", "connected_tv"], "recommend": ["long_take_punctuated", "reverse_crescendo"] }
+  ]
+}

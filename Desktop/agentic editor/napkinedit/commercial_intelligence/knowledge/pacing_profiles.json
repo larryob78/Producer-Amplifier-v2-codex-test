@@ -1,0 +1,58 @@
+[
+  {
+    "id": "slow_build_crescendo",
+    "asl_progression": [8.0, 5.0, 3.0, 1.5, 0.8],
+    "best_for": ["dramatic_reveals", "product_launches", "emotional_storytelling", "cinema"],
+    "music_arc_match": ["crescendo", "silence_to_music"],
+    "emotional_arc_match": ["inspiration_crescendo", "tension_release", "empathy_journey"]
+  },
+  {
+    "id": "front_loaded",
+    "asl_progression": [1.0, 1.5, 2.5, 4.0, 6.0],
+    "best_for": ["social_media", "pre_roll", "15s_spots", "attention_economy"],
+    "music_arc_match": ["rhythmic_backbone", "stinger_punctuated"],
+    "emotional_arc_match": ["surprise_reframe", "humor_to_heart"]
+  },
+  {
+    "id": "steady_rhythm",
+    "asl_progression": [3.0, 3.0, 3.0, 3.0],
+    "best_for": ["instructional", "testimonial", "product_demo", "reliability"],
+    "music_arc_match": ["underscore_swell", "verse_chorus"],
+    "emotional_arc_match": ["sustained_awe", "flat_affect"]
+  },
+  {
+    "id": "wave",
+    "asl_progression": [2.0, 5.0, 1.5, 6.0, 1.0, 4.0],
+    "best_for": ["long_form_60s_plus", "multi_chapter", "campaign_films"],
+    "music_arc_match": ["verse_chorus", "dual_arc"],
+    "emotional_arc_match": ["tension_release", "humor_to_heart"]
+  },
+  {
+    "id": "staccato_burst",
+    "asl_progression": [0.5, 0.8, 0.6, 1.0, 0.5],
+    "best_for": ["sports", "automotive", "fashion", "music", "energy_drinks", "youth"],
+    "music_arc_match": ["rhythmic_backbone"],
+    "emotional_arc_match": ["defiance", "sustained_awe"]
+  },
+  {
+    "id": "long_take_punctuated",
+    "asl_progression": [12.0, 12.0, 0.5, 15.0, 0.3],
+    "best_for": ["luxury", "prestige", "emotional_depth", "cinematic"],
+    "music_arc_match": ["evolving_texture", "silence_to_music"],
+    "emotional_arc_match": ["empathy_journey", "bittersweet"]
+  },
+  {
+    "id": "breathing_rhythm",
+    "asl_progression": [3.0, 4.5, 2.0, 3.5, 5.0, 2.5],
+    "best_for": ["lifestyle", "wellness", "documentary", "character_driven"],
+    "music_arc_match": ["underscore_swell", "evolving_texture"],
+    "emotional_arc_match": ["empathy_journey", "nostalgia_warmth"]
+  },
+  {
+    "id": "flat_to_explosion",
+    "asl_progression": [6.0, 6.0, 6.0, 0.3, 0.3, 0.5],
+    "best_for": ["surprise_reveals", "shock_value", "safety_PSAs", "twist_narratives"],
+    "music_arc_match": ["silence_to_music", "music_to_silence"],
+    "emotional_arc_match": ["surprise_reframe", "fear_to_relief"]
+  }
+]

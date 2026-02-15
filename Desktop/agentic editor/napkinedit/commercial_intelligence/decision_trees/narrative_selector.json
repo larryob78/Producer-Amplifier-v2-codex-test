@@ -1,0 +1,11 @@
+{
+  "description": "Maps content type to narrative structure",
+  "rules": [
+    { "content_type": "hero_story", "narrative_type": ["three_act_linear", "hero_journey_compressed"] },
+    { "content_type": "multiple_perspectives", "narrative_type": ["vignette_anthology", "parallel_narratives"] },
+    { "content_type": "product_demo", "narrative_type": ["problem_solution", "before_after"] },
+    { "content_type": "brand_purpose", "narrative_type": ["testimony_interview", "twist_reveal"] },
+    { "content_type": "energy_lifestyle", "narrative_type": ["montage_driven", "abstract_associative"] },
+    { "content_type": "luxury", "narrative_type": ["single_continuous", "day_in_the_life"] }
+  ]
+}
